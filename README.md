@@ -20,6 +20,7 @@ A identidade do projeto tem como principal característica o espírito de comuni
 - Proporcionar uma navegação simples e intuitiva.
 - Incentivar a participação em treinos e eventos coletivos.
 - Desenvolver uma interface responsiva para desktop e dispositivos móveis.
+- Criar um Design System para padronizar os elementos visuais.
 - Documentar o desenvolvimento do projeto no GitHub.
 
 ---
@@ -157,69 +158,59 @@ A identidade visual foi desenvolvida com uma proposta acolhedora e comunitária.
 - Poppins Regular: textos e descrições.
 
 ---
-🧩 Design System
+
+# 🧩 Design System
 
 Foi desenvolvido um Design System para documentar e padronizar os elementos visuais e as regras de organização das interfaces Desktop e Mobile.
 
-✔ Cores e tipografia
+### ✔ Cores e tipografia
 
-Definição da paleta de cores do projeto.
+- Definição da paleta de cores do projeto.
+- Padronização da família tipográfica Poppins.
+- Definição de tamanhos e pesos tipográficos para Desktop e Mobile.
 
-Padronização da família tipográfica Poppins.
+### ✔ Componentes
 
-Definição de tamanhos e pesos tipográficos para Desktop e Mobile.
+- Botões: fundo verde, texto branco e cantos arredondados com raio de 8 px.
+- Campos de formulário: fundo branco, borda cinza e raio de 6 px.
+- Cards: fundo cinza claro (`#F2F2F2`) e raio de 12 px.
+- Imagens: cantos arredondados com raio de 12 px.
 
-✔ Componentes
+### ✔ Dimensões dos cards
 
-Botões: fundo verde, texto branco e cantos arredondados com raio de 8 px.
+- Desktop: 380 × 180 px.
+- Mobile: 350 × 150 px.
 
-Campos de formulário: fundo branco, borda cinza e raio de 6 px.
-
-Cards: fundo cinza claro (#F2F2F2) e raio de 12 px.
-
-Imagens: cantos arredondados com raio de 12 px.
-
-✔ Dimensões dos cards
-
-Desktop: 380 × 180 px.
-
-Mobile: 350 × 150 px.
-
-✔ Espaçamentos
+### ✔ Espaçamentos
 
 Definição de uma escala de espaçamentos para organizar os elementos:
 
-Microespaçamentos: 8, 16 e 24 px.
+- **Microespaçamentos:** 8, 16 e 24 px.
+- **Macroespaçamentos:** 32, 48 e 64 px.
 
-Macroespaçamentos: 32, 48 e 64 px.
+### ✔ Alinhamento e margens
 
-✔ Alinhamento e margens
+- Margens laterais Desktop: 60 px.
+- Margens laterais Mobile: 20 px.
+- Alinhamento predominante do conteúdo à esquerda.
 
-Margens laterais Desktop: 60 px.
-
-Margens laterais Mobile: 20 px.
-
-Alinhamento predominante do conteúdo à esquerda.
-
-✔ Organização do layout
+### ✔ Organização do layout
 
 Documentação da composição dos principais elementos das interfaces:
 
-Header Desktop e Mobile.
-
-Seção principal.
-
-Seções de conteúdo.
-
-Formulário.
-
-Rodapé Desktop e Mobile.
+- Header Desktop e Mobile.
+- Seção principal.
+- Seções de conteúdo.
+- Formulário.
+- Rodapé Desktop e Mobile.
 
 O Design System tem como objetivo garantir consistência visual, facilitar a organização dos componentes e orientar a aplicação dos padrões nas diferentes versões da interface.
 
+---
+
 # 🛠 Ferramentas Utilizadas
 
-- **Figma:** desenvolvimento dos wireframes e organização da interface.
+- **Figma:** desenvolvimento dos wireframes, interfaces e organização do Design System.
 - **GitHub:** documentação e apresentação do projeto.
 - **DIO:** plataforma de aprendizagem e desafio de UX/UI.
 
@@ -242,6 +233,7 @@ O projeto contempla versões de baixa e média fidelidade para Desktop e Mobile.
 # 🔗 Link do Projeto no Figma
 
 [Visualizar o projeto CORRE COM A GENTE no Figma](https://www.figma.com/design/bKTP3Zv2VipZUE6IltkO5R/CORRE-COM-A-GENTE?node-id=0-1)
+
 ---
 
 # 🚀 Aprendizados
@@ -255,6 +247,8 @@ Durante o desenvolvimento deste projeto foi possível praticar:
 - Organização e hierarquia das informações.
 - Aplicação de regras de usabilidade.
 - Planejamento de interfaces responsivas.
+- Criação e documentação de um Design System.
+- Padronização de componentes e elementos visuais.
 - Documentação de projetos utilizando GitHub.
 
 ---
