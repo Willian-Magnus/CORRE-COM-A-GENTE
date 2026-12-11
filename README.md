@@ -157,6 +157,65 @@ A identidade visual foi desenvolvida com uma proposta acolhedora e comunitária.
 - Poppins Regular: textos e descrições.
 
 ---
+🧩 Design System
+
+Foi desenvolvido um Design System para documentar e padronizar os elementos visuais e as regras de organização das interfaces Desktop e Mobile.
+
+✔ Cores e tipografia
+
+Definição da paleta de cores do projeto.
+
+Padronização da família tipográfica Poppins.
+
+Definição de tamanhos e pesos tipográficos para Desktop e Mobile.
+
+✔ Componentes
+
+Botões: fundo verde, texto branco e cantos arredondados com raio de 8 px.
+
+Campos de formulário: fundo branco, borda cinza e raio de 6 px.
+
+Cards: fundo cinza claro (#F2F2F2) e raio de 12 px.
+
+Imagens: cantos arredondados com raio de 12 px.
+
+✔ Dimensões dos cards
+
+Desktop: 380 × 180 px.
+
+Mobile: 350 × 150 px.
+
+✔ Espaçamentos
+
+Definição de uma escala de espaçamentos para organizar os elementos:
+
+Microespaçamentos: 8, 16 e 24 px.
+
+Macroespaçamentos: 32, 48 e 64 px.
+
+✔ Alinhamento e margens
+
+Margens laterais Desktop: 60 px.
+
+Margens laterais Mobile: 20 px.
+
+Alinhamento predominante do conteúdo à esquerda.
+
+✔ Organização do layout
+
+Documentação da composição dos principais elementos das interfaces:
+
+Header Desktop e Mobile.
+
+Seção principal.
+
+Seções de conteúdo.
+
+Formulário.
+
+Rodapé Desktop e Mobile.
+
+O Design System tem como objetivo garantir consistência visual, facilitar a organização dos componentes e orientar a aplicação dos padrões nas diferentes versões da interface.
 
 # 🛠 Ferramentas Utilizadas
 
